@@ -53,7 +53,7 @@ This structure improves performance and simplifies DAX calculations.
 ---
 
 ## 📸 Dashboard Preview
-![Customer Churn Dashboard](Screenshots/dashboard.png)
+![Customer Churn Dashboard](Dashboard.png)
 
 ---
 
